@@ -6,10 +6,10 @@ package proyectocomunalumnos2324;
 
 /**
  *
- * @author rub11
+ * @author Iker Lopez Amador
  */
-public class Clase_RubenDavidRat {
-    public void rubenRat (){
-        System.out.println("Metodo de Ruben David Rat");
+public class Clase_IkerLopezAmador {
+    public void ikerlopezamador (){
+        System.out.println("Metodo de Iker Lopez Amador");
     }
 }
