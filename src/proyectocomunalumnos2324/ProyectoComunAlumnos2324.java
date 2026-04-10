@@ -6,7 +6,7 @@ package proyectocomunalumnos2324;
 
 /**
  *
- * @author sonia
+ * @author Natalia
  */
 public class ProyectoComunAlumnos2324 {
 
@@ -16,6 +16,9 @@ public class ProyectoComunAlumnos2324 {
     public static void main(String[] args) {
         Clase_RubenDavidRat r = new Clase_RubenDavidRat();
         r.rubenRat();
+    }
+    public static void metodoNatalia(){
+        System.out.println("Hola");
     }
     
 }
